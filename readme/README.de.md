@@ -33,8 +33,10 @@
 
 ---
 
-## 🛠️ Was ist Crowser?
-Crowser ist eine moderne Chrome-, Brave- und Edge-Erweiterung (Manifest V3), die Website-Navigationsmenüs automatisch erkennt, in eine einheitliche Leiste direkt unter der Adressleiste verschiebt — mit dem echten Favicon ganz links — und überladene Header sauber ausblendet, um mehr Platz für Inhalte zu schaffen.
+## 🛠️ Was ist Crowser? (Konzept & v0.1-Prototyp)
+**Crowser** ist ursprünglich die **Idee eines neuartigen Webbrowsers**, bei dem Website-Menüs direkt in eine einheitliche Browserleiste unter der Adressleiste (mit dem Favicon ganz links) integriert werden — für eine konsistente Bedienung und mehr Platz für Webinhalte.
+
+> **🧪 Experimentelle v0.1-Erweiterung:** Dieses Repository ist der **erste funktionsfähige Prototyp (v0.1)** als Chrome-, Brave- und Edge-Erweiterung (Manifest V3), um die Crowser-Idee im Alltag zu testen und weiterzuentwickeln.
 
 ## ✨ Funktionen
 * **Einheitliche Website-Menüleiste:** Die Navigation jeder Website erscheint immer an derselben Stelle unter der Adressleiste, inklusive Website-**Favicon** links.

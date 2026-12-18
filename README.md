@@ -33,8 +33,10 @@
 
 ---
 
-## 🛠️ What is Crowser?
-Crowser is a next-generation Chrome / Brave / Edge (Manifest V3) browser extension that brings a unified navigation standard to the web. It automatically detects website top navigation menus, elevates them into one sleek bar right beneath your address bar — complete with the site's favicon on the far left — and cleanly hides cluttered in-page headers to reclaim valuable screen space.
+## 🛠️ What is Crowser? (Concept & v0.1 Prototype)
+**Crowser** started as a **concept for a next-generation web browser** — a browser where website navigation is no longer scattered across every page, but natively standardized into one sleek bar right beneath the address bar (with the site's favicon anchored on the far left), freeing up more design and content space for websites.
+
+> **🧪 Experimental v0.1 Extension:** This repository is the **first working prototype (v0.1)** built as a Chrome / Brave / Edge (Manifest V3) extension to **test, experience, and evolve the Crowser concept** on real websites today. It automatically detects site navigation menus, elevates them into a unified bar beneath your address bar, and cleanly hides cluttered in-page headers so anyone can try the idea right now and help shape its future.
 
 ## ✨ Features
 * **Unified Site Menu Bar:** Every website's navigation lives in the exact same predictable bar right below your address bar, with the site's real **favicon** anchored at the start.

@@ -33,8 +33,10 @@
 
 ---
 
-## 🛠️ Qu'est-ce que Crowser ?
-Crowser est une extension Chrome / Brave / Edge (Manifest V3) qui détecte automatiquement les menus de navigation des sites web, les réunit dans une barre élégante juste sous la barre d'adresse — avec le favicon du site à gauche — et masque proprement les en-têtes encombrants pour libérer votre écran.
+## 🛠️ Qu'est-ce que Crowser ? (Concept & Prototype v0.1)
+**Crowser** est avant tout un **concept de navigateur nouvelle génération** dans lequel les menus de chaque site web sont nativement unifiés dans une barre standard juste sous la barre d'adresse (avec le favicon du site à gauche), offrant plus d'espace au contenu.
+
+> **🧪 Extension expérimentale v0.1 :** Ce dépôt est le **premier prototype fonctionnel (v0.1)** sous forme d'extension Chrome / Brave / Edge (Manifest V3), conçu pour **tester, expérimenter et faire évoluer le concept Crowser** dès aujourd'hui sur de vrais sites.
 
 ## ✨ Fonctionnalités
 * **Barre de menu unifiée :** La navigation de chaque site se trouve toujours au même endroit, avec le vrai **favicon** du site à gauche.

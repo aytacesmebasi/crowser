@@ -33,8 +33,10 @@
 
 ---
 
-## 🛠️ Crowser Nedir?
-Crowser, web sitelerinin dağınık üst menülerini otomatik olarak tespit edip adres çubuğunun hemen altındaki tek ve standart bir çubuğa taşıyan yeni nesil bir Chrome / Brave / Edge (Manifest V3) tarayıcı eklentisidir. Çubuğun en solunda sitenin gerçek faviconu belirir; sayfa içindeki kalabalık başlıklar ise AdBlock tarzı güvenli bir yöntemle gizlenerek size çok daha geniş bir içerik alanı kazandırır.
+## 🛠️ Crowser Nedir? (Fikir & v0.1 Prototipi)
+**Crowser**, aslında **yeni nesil bir tarayıcı fikri** olarak doğdu: Web sitelerinin üstte, solda veya sağda dağınık duran menülerinin doğrudan tarayıcının kendi arayüzüne — adres çubuğunun hemen altındaki tek standart bir çubuğa (en solda sitenin faviconu ile birlikte) — entegre edildiği, hem menü standardı sunan hem de sitelere daha fazla tasarım alanı bırakan bir tarayıcı konsepti.
+
+> **🧪 Deneysel v0.1 Eklenti:** Bu proje, Crowser tarayıcı fikrini gerçek siteler üzerinde **denemek, geliştirmek ve toplulukla birlikte test etmek** için hazırlanmış **0.1 sürümlü ilk çalışan eklenti prototipidir** (Chrome / Brave / Edge · Manifest V3). Sitelerin menülerini otomatik tespit edip tek bir standart çubuğa taşır ve sayfa içindeki kalabalık üst menüleri AdBlock tarzı güvenli yöntemle gizler.
 
 ## ✨ Özellikler
 * **Birleşik Site Menü Çubuğu:** Hangi siteyi açarsanız açın menüler her zaman aynı yerde, adres çubuğunun hemen altında ve en solda sitenin gerçek **faviconu** ile birlikte belirir.
