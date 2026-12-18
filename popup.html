@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Crowser</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 320px;
+      background: #0d1019;
+      color: #f1f5f9;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      padding: 14px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255,255,255,0.09);
+    }
+    .logo {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      object-fit: cover;
+    }
+    .brand-name {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(90deg, #fff, #7dd3fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .brand-sub {
+      font-size: 11px;
+      color: #94a3b8;
+    }
+    .status-card {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.24);
+      font-size: 12px;
+    }
+    .status-domain {
+      font-weight: 700;
+      color: #e0f2fe;
+      margin-bottom: 3px;
+      word-break: break-all;
+    }
+    .status-meta {
+      color: #94a3b8;
+      font-size: 11.5px;
+    }
+    .row {
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 11px;
+      border-radius: 9px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.07);
+      font-size: 12.5px;
+      font-weight: 500;
+    }
+    .switch {
+      position: relative;
+      width: 38px;
+      height: 22px;
+      flex-shrink: 0;
+    }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute;
+      inset: 0;
+      border-radius: 99px;
+      background: #334155;
+      cursor: pointer;
+      transition: 0.18s;
+    }
+    .slider::before {
+      content: "";
+      position: absolute;
+      width: 16px;
+      height: 16px;
+      left: 3px;
+      top: 3px;
+      border-radius: 50%;
+      background: #fff;
+      transition: 0.18s;
+    }
+    input:checked + .slider { background: #38bdf8; }
+    input:checked + .slider::before { transform: translateX(16px); }
+
+    select.lang-select {
+      background: #141927;
+      color: #e2e8f0;
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 7px;
+      padding: 4px 8px;
+      font-size: 12px;
+      font-family: inherit;
+      outline: none;
+      cursor: pointer;
+    }
+    select.lang-select:focus { border-color: #38bdf8; }
+
+    .actions {
+      margin-top: 11px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btn {
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.11);
+      background: rgba(255,255,255,0.05);
+      color: #e2e8f0;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.14s, border-color 0.14s;
+    }
+    .btn:hover {
+      background: rgba(255,255,255,0.11);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+    .btn.full { grid-column: 1 / -1; }
+    .tip {
+      margin-top: 11px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      font-size: 11px;
+      color: #64748b;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img class="logo" src="icons/icon48.png" alt="Crowser" />
+    <div>
+      <div class="brand-name">Crowser</div>
+      <div class="brand-sub" id="lbl-subtitle">Unified Site Menu Bar · v0.1</div>
+    </div>
+  </div>
+
+  <div class="status-card">
+    <div class="status-domain" id="domain">Loading...</div>
+    <div class="status-meta" id="meta">Checking tab status...</div>
+  </div>
+
+  <div class="row">
+    <span id="lbl-global">Crowser (All Sites)</span>
+    <label class="switch">
+      <input type="checkbox" id="toggle-global" checked />
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="row">
+    <span id="lbl-site">Active on This Site</span>
+    <label class="switch">
+      <input type="checkbox" id="toggle-site" checked />
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="row">
+    <span id="lbl-lang">Language</span>
+    <select id="lang-select" class="lang-select"></select>
+  </div>
+
+  <div class="actions">
+    <button class="btn" id="btn-peek">👁 Original Menu</button>
+    <button class="btn" id="btn-rescan">↻ Re-scan</button>
+    <button class="btn full" id="btn-theme">☀ Switch Theme</button>
+  </div>
+
+  <div class="tip">
+    <div id="lbl-tip1">Press Alt+M to toggle the bar anytime.</div>
+    <div id="lbl-tip2">Hide bookmarks bar with Ctrl+Shift+B for the full Crowser look.</div>
+  </div>
+
+  <script src="src/i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
